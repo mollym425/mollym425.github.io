@@ -1,0 +1,42 @@
+---
+title: "GDP And Infant Mortality"
+---
+
+[← All Projects](../projects.qmd)
+
+**Tools:** Docker, SQL, DuckDB, Python, Quarto, and APIs.
+
+An analysis of GDP per capita and infant mortality in the United States and Mexico from 2000 to 2024, packaged in a runnable Docker container. The workflow combines API data collection, SQL joins, visualizations, and a Quarto report.
+
+I adapted this project from a DATASCI 350 final project completed with Mia Sager, Aaira Agarwal, and Meghana Sivabalan. This repository contains my independently revised version.
+
+## Reproducible Workflow
+
+- A Python script retrieves GDP per capita and infant mortality from the World Bank API, saving raw JSON responses and CSV tables.
+- DuckDB joins the indicators by country and year. Python produces time-series plots and scatterplots with descriptive trend lines.
+- Docker supplies the software environment and renders the Quarto report from the saved data, without calling the API during rendering.
+
+## Selected Findings
+
+Infant mortality declined in both countries over the study period. Mexico experienced a larger decline despite a smaller increase in GDP per capita, while the United States consistently had higher GDP per capita and lower infant mortality.
+
+These national-level associations do not establish causation. The analysis covers only two countries and does not adjust for factors such as healthcare access, policy changes, or income inequality.
+
+![GDP per capita in Mexico and the United States, 2000–2024, measured in constant 2015 U.S. dollars. Source: World Bank.](../images/projects/gdp-per-capita-trends.png){fig-alt="Line chart showing GDP per capita rising substantially in the United States from 2000 to 2024, while Mexico’s GDP per capita remains comparatively stable and lower." width="100%"}
+
+![Infant mortality in Mexico and the United States, 2000–2024, measured as deaths under age one per 1,000 live births. Source: World Bank.](../images/projects/infant-mortality-trends.png){fig-alt="Line chart showing infant mortality declining in both countries from 2000 to 2024. Mexico has a larger decline but remains above the United States throughout the period." width="100%"}
+
+## Run The Project
+
+With Docker running, enter the cloned repository’s root folder and run:
+
+```bash
+docker build -t gdp-infant-mortality .
+docker run --rm -v "$(pwd)/output:/project/output" gdp-infant-mortality
+```
+
+The first command builds the analysis environment; the second renders the report and saves it to `output/report.html`. The repository README includes setup and optional data-refresh instructions.
+
+## Project Materials
+
+[Read The Report (HTML)](../files/projects/gdp-infant-mortality-report.html) · [View Code On GitHub](https://github.com/mollym425/gdp-infant-mortality)

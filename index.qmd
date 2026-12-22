@@ -1,0 +1,63 @@
+---
+pagetitle: "Molly Murphy"
+---
+
+::: {.home-intro}
+# Molly Murphy {.unnumbered .unlisted}
+
+I'm a student at Emory University pursuing a BS in Applied Mathematics and Statistics and an MSPH in Biostatistics through the accelerated 4+1 program. I'm interested in applying statistical methods and data science to improve healthcare and patient outcomes, particularly through clinical research, biomedical research, and healthcare analytics.
+
+[GitHub](https://github.com/mollym425) · [LinkedIn](https://www.linkedin.com/in/molly-murphy-865353299/) · [Email](mailto:mollyhelenmurphy@gmail.com) · [Resume](resume.qmd)
+:::
+
+## Education
+
+**Emory University** · Atlanta, Georgia
+
+- **B.S. in Applied Mathematics and Statistics** — expected May 2027
+- **M.S.P.H. in Biostatistics** — expected May 2028, accelerated 4+1 program
+
+### Selected Coursework
+
+#### Completed Graduate Coursework
+
+- **BIOS 512 & 513** — Probability and Statistical Inference sequence
+- **BIOS 508** — Biostatistical Methods
+- **BIOS 585** — Python Programming
+- **EPI 530** — Epidemiology
+
+#### Spring 2027 — Planned Coursework
+
+- **BIOS 509** — Applied Linear Models
+- **BIOS 520** — Clinical Trials
+- **BIOS 545** — R Programming
+
+## Featured Research
+
+### Computational Genetics of Alzheimer’s Disease
+
+**[Yang Lab](https://yanglab-emory.github.io/), Center for Computational & Quantitative Genetics · Emory University School of Medicine**
+
+I integrate genetic, single-nucleus RNA sequencing, and chromatin accessibility data to study cell-type- and cortical-layer-specific associations. My contributions include mixed-model association analyses, analyses of cell–cell communication, and reproducible R, Python, and Bash workflows for high-performance computing.
+
+### Publications & Preprints
+
+Dai, Q., **Murphy, M.**, Lyu, J., Tang, S., Hu, J., Tasaki, S., Wang, Y., Bennett, D. A., Menon, V., De Jager, P. L., Buchman, A. S., Epstein, M. P., & Yang, J. (2026). [Cell-Cell Communication Patterns in Alzheimer’s Disease Differ by Cortical Layer](https://www.medrxiv.org/content/10.64898/2026.10.05.26364776v1.full). *medRxiv* [Preprint]. Posted October 7, 2026. [doi:10.64898/2026.10.05.26364776](https://doi.org/10.64898/2026.10.05.26364776).
+
+## Selected Projects
+
+### Myocardial Infarction Complications Analysis
+
+An analysis of complications and mortality following myocardial infarction, using Python for statistical inference and predictive modeling. [View Project](projects/myocardial-infarction.qmd).
+
+### GDP And Infant Mortality
+
+An analysis of GDP and infant mortality packaged in a runnable Docker container, using SQL, DuckDB, Quarto, and APIs. [View Project](projects/gdp-infant-mortality.qmd).
+
+### Radial Keratotomy Outcomes Analysis
+
+An analysis of one-year eye surgery outcomes using SAS and statistical inference. [View Project](projects/radial-keratotomy.qmd).
+
+### Healthcare Quality Analytics And Benchmarking
+
+An interactive healthcare quality and benchmarking dashboard using synthetic data, built with R and Shiny. [View Project](projects/synthetic-ehr-dashboard.qmd).

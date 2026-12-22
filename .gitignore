@@ -1,0 +1,12 @@
+# Quarto cache and rendered website
+/.quarto/
+/_site/
+
+# Old generated CV assets
+/cv_files/
+
+# Local system and session files
+.DS_Store
+.Rhistory
+.RData
+.env

@@ -1,0 +1,35 @@
+---
+title: "Projects"
+---
+
+## Myocardial Infarction Complications Analysis
+
+An analysis of patient characteristics and complications following myocardial infarction. Logistic regression and random forests were used to explore associations and evaluate predictions of complications and in-hospital mortality.
+
+**Tools:** pandas, SciPy, statsmodels, scikit-learn, Matplotlib, and seaborn.
+
+[View Project](projects/myocardial-infarction.qmd) · [View Code On GitHub](https://github.com/mollym425/myocardial-infarction-analysis)
+
+## GDP And Infant Mortality
+
+An analysis of GDP and infant mortality packaged in a runnable Docker container. The container provides a consistent environment for running the analysis with SQL, DuckDB, and Quarto.
+
+**Tools:** Docker, SQL, DuckDB, Quarto, and APIs.
+
+[View Project](projects/gdp-infant-mortality.qmd) · [View Code On GitHub](https://github.com/mollym425/gdp-infant-mortality)
+
+## Radial Keratotomy Outcomes Analysis
+
+An analysis of one-year outcomes following radial keratotomy, using data from 386 patients to examine changes in refraction and factors associated with favorable outcomes.
+
+**Tools & Methods:** SAS and statistical inference.
+
+[View Project](projects/radial-keratotomy.qmd) · [View Code On GitHub](https://github.com/mollym425/radial-keratotomy-analysis)
+
+## Healthcare Quality Analytics And Benchmarking
+
+An interactive Shiny dashboard using synthetic EHR data to explore healthcare indicators over time, compare demographic groups, and demonstrate benchmarking workflows.
+
+**Tools:** R, Shiny, tidyverse, and Plotly.
+
+[View Project](projects/synthetic-ehr-dashboard.qmd) · [Open Dashboard](https://mollymurphy.shinyapps.io/synthetic-ehr-quality-dashboard/){target="_blank" rel="noopener"} · [View Code On GitHub](https://github.com/mollym425/synthetic-ehr-quality-dashboard)

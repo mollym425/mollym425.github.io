@@ -1,0 +1,38 @@
+---
+title: "Experience"
+---
+
+## [Our House](https://ourhousega.org/)
+
+**Public Health Intern** · May–August 2026
+
+- Analyzed health outcomes in R and benchmarked clinic performance against comparable clinics and national targets.
+- Developed Excel dashboards and data-quality tools to support reporting across health, shelter, and early-childhood services.
+
+**Undergraduate Analyst** · January–May 2025
+
+- Analyzed client satisfaction surveys in R, using statistical tests and subgroup comparisons to examine disparities in housing stability and access to health services.
+
+## Teaching at Emory
+
+**Teaching Assistant and Grader** · January 2025–present  
+Department of Data and Decision Sciences, Emory University
+
+Introduction to Statistical Computing I & II (DATASCI 150 & 151)
+
+- Hold weekly office hours to help students use R and Python for data analysis and visualization.
+- Grade assignments and provide feedback to help students understand and correct errors.
+
+## Biotechnology Internship
+
+**R&D Intern — CNS Therapeutics** · June–September 2025  
+Confidential Biotechnology Company
+
+- Developed Python tools to collect and structure clinical trial data for research on central nervous system therapeutics.
+- Built data infrastructure using Docker and PostgreSQL to support predictive modeling.
+
+## [BioKind Analytics](https://www.biokind.org/)
+
+**Vice President, Emory University Chapter** · August 2024–present
+
+- Design and lead healthcare analytics workshops, teaching undergraduate analysts practical statistical programming skills.

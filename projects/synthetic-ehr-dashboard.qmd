@@ -1,0 +1,36 @@
+---
+title: "Synthetic EHR Quality Dashboard"
+---
+
+[← All Projects](../projects.qmd)
+
+**Tools:** R, Shiny, tidyverse, lubridate, and Plotly.
+
+An interactive dashboard for exploring healthcare measures using synthetic electronic health record data from Synthea. The project brings together data preparation, interactive visualization, and benchmark comparisons in a Shiny application.
+
+[Open Dashboard](https://mollymurphy.shinyapps.io/synthetic-ehr-quality-dashboard/){target="_blank" rel="noopener"}
+
+![The dashboard’s Trends tab, showing blood pressure control over time with year-range and metric controls. All displayed data are synthetic.](../images/projects/synthetic-ehr-dashboard-trends.png){fig-alt="Screenshot of the Synthetic EHR Quality Dashboard Trends tab. A year slider spans 2000–2021, BP Control is selected, and a line chart shows annual percentages." width="100%"}
+
+## Data And Methods
+
+Patient, encounter, and observation records are combined into one record per active patient-year. The preparation workflow selects the latest available annual measurements and derives indicators for blood pressure, A1C, obesity, and depression screening.
+
+The dashboard covers 2000–2021. Rates use patient-years with available measurements for each indicator; trend and demographic charts exclude years or groups with fewer than 10 available observations.
+
+## Dashboard Features
+
+- **Overview:** Summarizes patients, active patient-years, and healthcare indicators for a selected date range.
+- **Trends:** Shows how selected indicators vary over time through interactive Plotly charts.
+- **Demographic Comparisons:** Explores differences by race, ethnicity, gender, and age group.
+- **Benchmarks:** Places synthetic rates alongside reference targets and prevalence estimates for context.
+- **Methods:** Explains the data source, metric definitions, and limitations.
+
+## Interpretation
+
+This project demonstrates an analytics workflow using synthetic data; it does not report real clinic performance or patient outcomes.
+
+## Project Materials
+
+[View Code On GitHub](https://github.com/mollym425/synthetic-ehr-quality-dashboard) · [Open Dashboard](https://mollymurphy.shinyapps.io/synthetic-ehr-quality-dashboard/){target="_blank" rel="noopener"}
+

@@ -1,0 +1,34 @@
+---
+title: "Myocardial Infarction Complications Analysis"
+---
+
+[← All Projects](../projects.qmd)
+
+**Tools:** Python, pandas, NumPy, SciPy, statsmodels, scikit-learn, Matplotlib, and seaborn.
+
+An analysis of complications following myocardial infarction, examining how patient characteristics and time to hospital admission relate to outcomes. The project also examines whether adding data from the first three hospital days improves mortality prediction compared with admission data alone.
+
+**Data:** The UCI Myocardial Infarction Complications dataset contains records for 1,700 patients admitted to a hospital in Russia between 1992 and 1995, including patient characteristics, 11 complications, and in-hospital mortality.
+
+## Methods
+
+- Cleaned and recoded clinical variables, summarized missing data, and visualized complication frequencies and co-occurrence.
+- Examined associations using statistical tests and multivariable logistic regression, with false discovery rate adjustment for multiple comparisons.
+- Evaluated logistic regression for in-hospital mortality and a random forest model for individual complications using held-out test data.
+
+## Selected Findings
+
+- Chronic heart failure was the most common complication, occurring in approximately 23% of patients.
+- Age, heart failure history, diabetes, diastolic blood pressure, and potassium remained associated with complications after adjusting for other patient characteristics and multiple testing.
+- Adding hospital days 1–3 data increased test-set mortality ROC-AUC from 0.796 to 0.829. However, both models identified only 9 of 54 deaths at the classification threshold used.
+- The random forest model also had limited ability to identify individual complications, reflected in low precision, recall, and F1 scores.
+
+![Adjusted odds ratios and 95% confidence intervals for experiencing at least one post-myocardial infarction complication. Estimates come from a multivariable logistic regression model; the dashed line marks an odds ratio of 1. Confidence intervals are not adjusted for multiple testing.](../images/projects/myocardial-infarction-forest-plot.png){fig-alt="Forest plot of adjusted odds ratios for 14 patient characteristics. Heart failure history and diabetes have estimates above 1, while potassium has an estimate below 1. Horizontal lines show 95% confidence intervals on a logarithmic scale." width="715"}
+
+## Limitations
+
+The historical, single-hospital dataset limits generalizability. Missing data, rare outcomes, and evaluation on a single train/test split also limit interpretation. The analyses describe associations rather than causal effects.
+
+## Project Materials
+
+[Read The Report (PDF)](../files/projects/myocardial-infarction-report.pdf) · [Download Slides (PowerPoint)](../files/projects/myocardial-infarction-slides.pptx) · [View Code On GitHub](https://github.com/mollym425/myocardial-infarction-analysis)

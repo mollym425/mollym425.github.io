@@ -1,0 +1,11 @@
+---
+title: "Resume"
+---
+
+<a href="files/molly-murphy-resume.pdf" download>Download Resume (PDF)</a>
+
+<iframe src="files/molly-murphy-resume.pdf" title="Molly Murphy’s Resume" width="100%" height="900" style="border: 0;">
+  <p><a href="files/molly-murphy-resume.pdf">Open Resume (PDF)</a></p>
+</iframe>
+
+[Open Resume In A New Tab](files/molly-murphy-resume.pdf){target="_blank" rel="noopener"}

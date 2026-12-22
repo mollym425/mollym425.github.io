@@ -1,0 +1,22 @@
+---
+title: "Research"
+---
+
+## Publications & Preprints
+
+Dai, Q., **Murphy, M.**, Lyu, J., Tang, S., Hu, J., Tasaki, S., Wang, Y., Bennett, D. A., Menon, V., De Jager, P. L., Buchman, A. S., Epstein, M. P., & Yang, J. (2026). [Cell-Cell Communication Patterns in Alzheimer’s Disease Differ by Cortical Layer](https://www.medrxiv.org/content/10.64898/2026.10.05.26364776v1.full). *medRxiv* [Preprint]. Posted October 7, 2026. [doi:10.64898/2026.10.05.26364776](https://doi.org/10.64898/2026.10.05.26364776).
+
+## Computational Genetics of Alzheimer’s Disease
+
+**Undergraduate Computational Genetics Research Assistant** · September 2025–present
+
+[Yang Lab](https://yanglab-emory.github.io/), Center for Computational & Quantitative Genetics  
+Emory University School of Medicine
+
+I use genetic and single-nucleus sequencing data to study Alzheimer’s disease across brain cell types and cortical layers. My work examines gene expression, chromatin accessibility, and communication between cells.
+
+### My Contributions
+
+- Analyze associations between genetic variation, gene expression, and chromatin accessibility using mixed models.
+- Analyze differences in cell–cell communication across disease groups and brain cell types.
+- Build reproducible R, Python, and Bash workflows for data processing and statistical analysis on computing clusters.

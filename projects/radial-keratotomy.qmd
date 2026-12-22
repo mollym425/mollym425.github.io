@@ -1,0 +1,35 @@
+---
+title: "Radial Keratotomy Outcomes Analysis"
+---
+
+[← All Projects](../projects.qmd)
+
+**Tools:** SAS.
+
+An analysis of one-year refractive outcomes following radial keratotomy, examining changes in nearsightedness and associations between patient characteristics and surgical outcomes.
+
+*Group project with Yihang Hu and Annika Nadkarni.*
+
+## Data And Methods
+
+The analysis used data on 386 patients from the Prospective Evaluation of Radial Keratotomy (PERK) study. Outcomes included change in refraction and a favorable refractive outcome, defined as a one-year refraction between −1 and +1 diopters.
+
+- Estimated mean outcomes and the proportion of favorable outcomes with 95% confidence intervals.
+- Used Pearson correlations, two-sample t-tests, and chi-squared tests to examine associations with patient and surgical characteristics.
+- Used multivariable logistic regression to assess baseline refraction while adjusting for age, sex, intraocular pressure, and prior soft contact lens use.
+
+## Selected Findings
+
+- Mean refraction changed from −3.99 diopters at baseline to −0.299 diopters after one year.
+- Approximately 65% of patients achieved a favorable refractive outcome (95% CI: 60.27%–69.78%).
+- In the adjusted model, baseline refraction was the only statistically significant predictor: patients with less severe baseline myopia were more likely to achieve a favorable outcome.
+
+![Distribution of the change in refraction one year after surgery among 386 patients. Change was calculated as one-year minus baseline refraction, measured in diopters.](../images/projects/radial-keratotomy-refraction-change.png){fig-alt="Histogram of one-year change in refraction in diopters. The distribution peaks near 3 diopters and has a longer right tail; the vertical axis shows percent of patients." width="100%"}
+
+## Limitations
+
+Follow-up was limited to one year, and the study had no control group. Findings do not establish causal effects or generalize to patients younger than 21. Central clear zone diameter was selected based on baseline myopia, complicating interpretation of comparisons across surgical groups.
+
+## Project Materials
+
+[Read The Report (PDF)](../files/projects/radial-keratotomy-report.pdf) · [View Code On GitHub](https://github.com/mollym425/radial-keratotomy-analysis)
