@@ -1,0 +1,275 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Molly Murphy",
+    "section": "",
+    "text": "I’m a student at Emory University pursuing a BS in Applied Mathematics and Statistics and an MSPH in Biostatistics through the accelerated 4+1 program. I’m interested in applying statistical methods and data science to improve healthcare and patient outcomes, particularly through clinical research, biomedical research, and healthcare analytics.\nGitHub · LinkedIn · Email · Resume"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Molly Murphy",
+    "section": "Education",
+    "text": "Education\nEmory University · Atlanta, Georgia\n\nB.S. in Applied Mathematics and Statistics — expected May 2027\nM.S.P.H. in Biostatistics — expected May 2028, accelerated 4+1 program\n\n\nSelected Coursework\n\nCompleted Graduate Coursework\n\nBIOS 512 & 513 — Probability and Statistical Inference sequence\nBIOS 508 — Biostatistical Methods\nBIOS 585 — Python Programming\nEPI 530 — Epidemiology\n\n\n\nSpring 2027 — Planned Coursework\n\nBIOS 509 — Applied Linear Models\nBIOS 520 — Clinical Trials\nBIOS 545 — R Programming"
+  },
+  {
+    "objectID": "index.html#featured-research",
+    "href": "index.html#featured-research",
+    "title": "Molly Murphy",
+    "section": "Featured Research",
+    "text": "Featured Research\n\nComputational Genetics of Alzheimer’s Disease\nYang Lab, Center for Computational & Quantitative Genetics · Emory University School of Medicine\nI integrate genetic, single-nucleus RNA sequencing, and chromatin accessibility data to study cell-type- and cortical-layer-specific associations. My contributions include mixed-model association analyses, analyses of cell–cell communication, and reproducible R, Python, and Bash workflows for high-performance computing.\n\n\nPublications & Preprints\nDai, Q., Murphy, M., Lyu, J., Tang, S., Hu, J., Tasaki, S., Wang, Y., Bennett, D. A., Menon, V., De Jager, P. L., Buchman, A. S., Epstein, M. P., & Yang, J. (2026). Cell-Cell Communication Patterns in Alzheimer’s Disease Differ by Cortical Layer. medRxiv [Preprint]. Posted October 7, 2026. doi:10.64898/2026.10.05.26364776."
+  },
+  {
+    "objectID": "index.html#selected-projects",
+    "href": "index.html#selected-projects",
+    "title": "Molly Murphy",
+    "section": "Selected Projects",
+    "text": "Selected Projects\n\nMyocardial Infarction Complications Analysis\nAn analysis of complications and mortality following myocardial infarction, using Python for statistical inference and predictive modeling. View Project.\n\n\nGDP And Infant Mortality\nAn analysis of GDP and infant mortality packaged in a runnable Docker container, using SQL, DuckDB, Quarto, and APIs. View Project.\n\n\nRadial Keratotomy Outcomes Analysis\nAn analysis of one-year eye surgery outcomes using SAS and statistical inference. View Project.\n\n\nHealthcare Quality Analytics And Benchmarking\nAn interactive healthcare quality and benchmarking dashboard using synthetic data, built with R and Shiny. View Project."
+  },
+  {
+    "objectID": "projects/synthetic-ehr-dashboard.html",
+    "href": "projects/synthetic-ehr-dashboard.html",
+    "title": "Synthetic EHR Quality Dashboard",
+    "section": "",
+    "text": "← All Projects\nTools: R, Shiny, tidyverse, lubridate, and Plotly.\nAn interactive dashboard for exploring healthcare measures using synthetic electronic health record data from Synthea. The project brings together data preparation, interactive visualization, and benchmark comparisons in a Shiny application.\nOpen Dashboard"
+  },
+  {
+    "objectID": "projects/synthetic-ehr-dashboard.html#data-and-methods",
+    "href": "projects/synthetic-ehr-dashboard.html#data-and-methods",
+    "title": "Synthetic EHR Quality Dashboard",
+    "section": "Data And Methods",
+    "text": "Data And Methods\nPatient, encounter, and observation records are combined into one record per active patient-year. The preparation workflow selects the latest available annual measurements and derives indicators for blood pressure, A1C, obesity, and depression screening.\nThe dashboard covers 2000–2021. Rates use patient-years with available measurements for each indicator; trend and demographic charts exclude years or groups with fewer than 10 available observations."
+  },
+  {
+    "objectID": "projects/synthetic-ehr-dashboard.html#dashboard-features",
+    "href": "projects/synthetic-ehr-dashboard.html#dashboard-features",
+    "title": "Synthetic EHR Quality Dashboard",
+    "section": "Dashboard Features",
+    "text": "Dashboard Features\n\nOverview: Summarizes patients, active patient-years, and healthcare indicators for a selected date range.\nTrends: Shows how selected indicators vary over time through interactive Plotly charts.\nDemographic Comparisons: Explores differences by race, ethnicity, gender, and age group.\nBenchmarks: Places synthetic rates alongside reference targets and prevalence estimates for context.\nMethods: Explains the data source, metric definitions, and limitations."
+  },
+  {
+    "objectID": "projects/synthetic-ehr-dashboard.html#interpretation",
+    "href": "projects/synthetic-ehr-dashboard.html#interpretation",
+    "title": "Synthetic EHR Quality Dashboard",
+    "section": "Interpretation",
+    "text": "Interpretation\nThis project demonstrates an analytics workflow using synthetic data; it does not report real clinic performance or patient outcomes."
+  },
+  {
+    "objectID": "projects/synthetic-ehr-dashboard.html#project-materials",
+    "href": "projects/synthetic-ehr-dashboard.html#project-materials",
+    "title": "Synthetic EHR Quality Dashboard",
+    "section": "Project Materials",
+    "text": "Project Materials\nView Code On GitHub · Open Dashboard"
+  },
+  {
+    "objectID": "projects/gdp-infant-mortality.html",
+    "href": "projects/gdp-infant-mortality.html",
+    "title": "GDP And Infant Mortality",
+    "section": "",
+    "text": "← All Projects\nTools: Docker, SQL, DuckDB, Python, Quarto, and APIs.\nAn analysis of GDP per capita and infant mortality in the United States and Mexico from 2000 to 2024, packaged in a runnable Docker container. The workflow combines API data collection, SQL joins, visualizations, and a Quarto report.\nI adapted this project from a DATASCI 350 final project completed with Mia Sager, Aaira Agarwal, and Meghana Sivabalan. This repository contains my independently revised version."
+  },
+  {
+    "objectID": "projects/gdp-infant-mortality.html#reproducible-workflow",
+    "href": "projects/gdp-infant-mortality.html#reproducible-workflow",
+    "title": "GDP And Infant Mortality",
+    "section": "Reproducible Workflow",
+    "text": "Reproducible Workflow\n\nA Python script retrieves GDP per capita and infant mortality from the World Bank API, saving raw JSON responses and CSV tables.\nDuckDB joins the indicators by country and year. Python produces time-series plots and scatterplots with descriptive trend lines.\nDocker supplies the software environment and renders the Quarto report from the saved data, without calling the API during rendering."
+  },
+  {
+    "objectID": "projects/gdp-infant-mortality.html#selected-findings",
+    "href": "projects/gdp-infant-mortality.html#selected-findings",
+    "title": "GDP And Infant Mortality",
+    "section": "Selected Findings",
+    "text": "Selected Findings\nInfant mortality declined in both countries over the study period. Mexico experienced a larger decline despite a smaller increase in GDP per capita, while the United States consistently had higher GDP per capita and lower infant mortality.\nThese national-level associations do not establish causation. The analysis covers only two countries and does not adjust for factors such as healthcare access, policy changes, or income inequality.\n\n\n\nGDP per capita in Mexico and the United States, 2000–2024, measured in constant 2015 U.S. dollars. Source: World Bank.\n\n\n\n\n\nInfant mortality in Mexico and the United States, 2000–2024, measured as deaths under age one per 1,000 live births. Source: World Bank."
+  },
+  {
+    "objectID": "projects/gdp-infant-mortality.html#run-the-project",
+    "href": "projects/gdp-infant-mortality.html#run-the-project",
+    "title": "GDP And Infant Mortality",
+    "section": "Run The Project",
+    "text": "Run The Project\nWith Docker running, enter the cloned repository’s root folder and run:\ndocker build -t gdp-infant-mortality .\ndocker run --rm -v \"$(pwd)/output:/project/output\" gdp-infant-mortality\nThe first command builds the analysis environment; the second renders the report and saves it to output/report.html. The repository README includes setup and optional data-refresh instructions."
+  },
+  {
+    "objectID": "projects/gdp-infant-mortality.html#project-materials",
+    "href": "projects/gdp-infant-mortality.html#project-materials",
+    "title": "GDP And Infant Mortality",
+    "section": "Project Materials",
+    "text": "Project Materials\nRead The Report (HTML) · View Code On GitHub"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download Resume (PDF)\n\n&lt;p&gt;\n&lt;a href=\"files/molly-murphy-resume.pdf\"&gt;Open Resume (PDF)&lt;/a&gt;\n&lt;/p&gt;\n\nOpen Resume In A New Tab"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Dai, Q., Murphy, M., Lyu, J., Tang, S., Hu, J., Tasaki, S., Wang, Y., Bennett, D. A., Menon, V., De Jager, P. L., Buchman, A. S., Epstein, M. P., & Yang, J. (2026). Cell-Cell Communication Patterns in Alzheimer’s Disease Differ by Cortical Layer. medRxiv [Preprint]. Posted October 7, 2026. doi:10.64898/2026.10.05.26364776."
+  },
+  {
+    "objectID": "research.html#publications-preprints",
+    "href": "research.html#publications-preprints",
+    "title": "Research",
+    "section": "",
+    "text": "Dai, Q., Murphy, M., Lyu, J., Tang, S., Hu, J., Tasaki, S., Wang, Y., Bennett, D. A., Menon, V., De Jager, P. L., Buchman, A. S., Epstein, M. P., & Yang, J. (2026). Cell-Cell Communication Patterns in Alzheimer’s Disease Differ by Cortical Layer. medRxiv [Preprint]. Posted October 7, 2026. doi:10.64898/2026.10.05.26364776."
+  },
+  {
+    "objectID": "research.html#computational-genetics-of-alzheimers-disease",
+    "href": "research.html#computational-genetics-of-alzheimers-disease",
+    "title": "Research",
+    "section": "Computational Genetics of Alzheimer’s Disease",
+    "text": "Computational Genetics of Alzheimer’s Disease\nUndergraduate Computational Genetics Research Assistant · September 2025–present\nYang Lab, Center for Computational & Quantitative Genetics\nEmory University School of Medicine\nI use genetic and single-nucleus sequencing data to study Alzheimer’s disease across brain cell types and cortical layers. My work examines gene expression, chromatin accessibility, and communication between cells.\n\nMy Contributions\n\nAnalyze associations between genetic variation, gene expression, and chromatin accessibility using mixed models.\nAnalyze differences in cell–cell communication across disease groups and brain cell types.\nBuild reproducible R, Python, and Bash workflows for data processing and statistical analysis on computing clusters."
+  },
+  {
+    "objectID": "projects/radial-keratotomy.html",
+    "href": "projects/radial-keratotomy.html",
+    "title": "Radial Keratotomy Outcomes Analysis",
+    "section": "",
+    "text": "← All Projects\nTools: SAS.\nAn analysis of one-year refractive outcomes following radial keratotomy, examining changes in nearsightedness and associations between patient characteristics and surgical outcomes.\nGroup project with Yihang Hu and Annika Nadkarni."
+  },
+  {
+    "objectID": "projects/radial-keratotomy.html#data-and-methods",
+    "href": "projects/radial-keratotomy.html#data-and-methods",
+    "title": "Radial Keratotomy Outcomes Analysis",
+    "section": "Data And Methods",
+    "text": "Data And Methods\nThe analysis used data on 386 patients from the Prospective Evaluation of Radial Keratotomy (PERK) study. Outcomes included change in refraction and a favorable refractive outcome, defined as a one-year refraction between −1 and +1 diopters.\n\nEstimated mean outcomes and the proportion of favorable outcomes with 95% confidence intervals.\nUsed Pearson correlations, two-sample t-tests, and chi-squared tests to examine associations with patient and surgical characteristics.\nUsed multivariable logistic regression to assess baseline refraction while adjusting for age, sex, intraocular pressure, and prior soft contact lens use."
+  },
+  {
+    "objectID": "projects/radial-keratotomy.html#selected-findings",
+    "href": "projects/radial-keratotomy.html#selected-findings",
+    "title": "Radial Keratotomy Outcomes Analysis",
+    "section": "Selected Findings",
+    "text": "Selected Findings\n\nMean refraction changed from −3.99 diopters at baseline to −0.299 diopters after one year.\nApproximately 65% of patients achieved a favorable refractive outcome (95% CI: 60.27%–69.78%).\nIn the adjusted model, baseline refraction was the only statistically significant predictor: patients with less severe baseline myopia were more likely to achieve a favorable outcome.\n\n\n\n\nDistribution of the change in refraction one year after surgery among 386 patients. Change was calculated as one-year minus baseline refraction, measured in diopters."
+  },
+  {
+    "objectID": "projects/radial-keratotomy.html#limitations",
+    "href": "projects/radial-keratotomy.html#limitations",
+    "title": "Radial Keratotomy Outcomes Analysis",
+    "section": "Limitations",
+    "text": "Limitations\nFollow-up was limited to one year, and the study had no control group. Findings do not establish causal effects or generalize to patients younger than 21. Central clear zone diameter was selected based on baseline myopia, complicating interpretation of comparisons across surgical groups."
+  },
+  {
+    "objectID": "projects/radial-keratotomy.html#project-materials",
+    "href": "projects/radial-keratotomy.html#project-materials",
+    "title": "Radial Keratotomy Outcomes Analysis",
+    "section": "Project Materials",
+    "text": "Project Materials\nRead The Report (PDF) · View Code On GitHub"
+  },
+  {
+    "objectID": "projects/myocardial-infarction.html",
+    "href": "projects/myocardial-infarction.html",
+    "title": "Myocardial Infarction Complications Analysis",
+    "section": "",
+    "text": "← All Projects\nTools: Python, pandas, NumPy, SciPy, statsmodels, scikit-learn, Matplotlib, and seaborn.\nAn analysis of complications following myocardial infarction, examining how patient characteristics and time to hospital admission relate to outcomes. The project also examines whether adding data from the first three hospital days improves mortality prediction compared with admission data alone.\nData: The UCI Myocardial Infarction Complications dataset contains records for 1,700 patients admitted to a hospital in Russia between 1992 and 1995, including patient characteristics, 11 complications, and in-hospital mortality."
+  },
+  {
+    "objectID": "projects/myocardial-infarction.html#methods",
+    "href": "projects/myocardial-infarction.html#methods",
+    "title": "Myocardial Infarction Complications Analysis",
+    "section": "Methods",
+    "text": "Methods\n\nCleaned and recoded clinical variables, summarized missing data, and visualized complication frequencies and co-occurrence.\nExamined associations using statistical tests and multivariable logistic regression, with false discovery rate adjustment for multiple comparisons.\nEvaluated logistic regression for in-hospital mortality and a random forest model for individual complications using held-out test data."
+  },
+  {
+    "objectID": "projects/myocardial-infarction.html#selected-findings",
+    "href": "projects/myocardial-infarction.html#selected-findings",
+    "title": "Myocardial Infarction Complications Analysis",
+    "section": "Selected Findings",
+    "text": "Selected Findings\n\nChronic heart failure was the most common complication, occurring in approximately 23% of patients.\nAge, heart failure history, diabetes, diastolic blood pressure, and potassium remained associated with complications after adjusting for other patient characteristics and multiple testing.\nAdding hospital days 1–3 data increased test-set mortality ROC-AUC from 0.796 to 0.829. However, both models identified only 9 of 54 deaths at the classification threshold used.\nThe random forest model also had limited ability to identify individual complications, reflected in low precision, recall, and F1 scores.\n\n\n\n\nAdjusted odds ratios and 95% confidence intervals for experiencing at least one post-myocardial infarction complication. Estimates come from a multivariable logistic regression model; the dashed line marks an odds ratio of 1. Confidence intervals are not adjusted for multiple testing."
+  },
+  {
+    "objectID": "projects/myocardial-infarction.html#limitations",
+    "href": "projects/myocardial-infarction.html#limitations",
+    "title": "Myocardial Infarction Complications Analysis",
+    "section": "Limitations",
+    "text": "Limitations\nThe historical, single-hospital dataset limits generalizability. Missing data, rare outcomes, and evaluation on a single train/test split also limit interpretation. The analyses describe associations rather than causal effects."
+  },
+  {
+    "objectID": "projects/myocardial-infarction.html#project-materials",
+    "href": "projects/myocardial-infarction.html#project-materials",
+    "title": "Myocardial Infarction Complications Analysis",
+    "section": "Project Materials",
+    "text": "Project Materials\nRead The Report (PDF) · Download Slides (PowerPoint) · View Code On GitHub"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "An analysis of patient characteristics and complications following myocardial infarction. Logistic regression and random forests were used to explore associations and evaluate predictions of complications and in-hospital mortality.\nTools: pandas, SciPy, statsmodels, scikit-learn, Matplotlib, and seaborn.\nView Project · View Code On GitHub"
+  },
+  {
+    "objectID": "projects.html#myocardial-infarction-complications-analysis",
+    "href": "projects.html#myocardial-infarction-complications-analysis",
+    "title": "Projects",
+    "section": "",
+    "text": "An analysis of patient characteristics and complications following myocardial infarction. Logistic regression and random forests were used to explore associations and evaluate predictions of complications and in-hospital mortality.\nTools: pandas, SciPy, statsmodels, scikit-learn, Matplotlib, and seaborn.\nView Project · View Code On GitHub"
+  },
+  {
+    "objectID": "projects.html#gdp-and-infant-mortality",
+    "href": "projects.html#gdp-and-infant-mortality",
+    "title": "Projects",
+    "section": "GDP And Infant Mortality",
+    "text": "GDP And Infant Mortality\nAn analysis of GDP and infant mortality packaged in a runnable Docker container. The container provides a consistent environment for running the analysis with SQL, DuckDB, and Quarto.\nTools: Docker, SQL, DuckDB, Quarto, and APIs.\nView Project · View Code On GitHub"
+  },
+  {
+    "objectID": "projects.html#radial-keratotomy-outcomes-analysis",
+    "href": "projects.html#radial-keratotomy-outcomes-analysis",
+    "title": "Projects",
+    "section": "Radial Keratotomy Outcomes Analysis",
+    "text": "Radial Keratotomy Outcomes Analysis\nAn analysis of one-year outcomes following radial keratotomy, using data from 386 patients to examine changes in refraction and factors associated with favorable outcomes.\nTools & Methods: SAS and statistical inference.\nView Project · View Code On GitHub"
+  },
+  {
+    "objectID": "projects.html#healthcare-quality-analytics-and-benchmarking",
+    "href": "projects.html#healthcare-quality-analytics-and-benchmarking",
+    "title": "Projects",
+    "section": "Healthcare Quality Analytics And Benchmarking",
+    "text": "Healthcare Quality Analytics And Benchmarking\nAn interactive Shiny dashboard using synthetic EHR data to explore healthcare indicators over time, compare demographic groups, and demonstrate benchmarking workflows.\nTools: R, Shiny, tidyverse, and Plotly.\nView Project · Open Dashboard · View Code On GitHub"
+  },
+  {
+    "objectID": "experience.html",
+    "href": "experience.html",
+    "title": "Experience",
+    "section": "",
+    "text": "Public Health Intern · May–August 2026\n\nAnalyzed health outcomes in R and benchmarked clinic performance against comparable clinics and national targets.\nDeveloped Excel dashboards and data-quality tools to support reporting across health, shelter, and early-childhood services.\n\nUndergraduate Analyst · January–May 2025\n\nAnalyzed client satisfaction surveys in R, using statistical tests and subgroup comparisons to examine disparities in housing stability and access to health services."
+  },
+  {
+    "objectID": "experience.html#our-house",
+    "href": "experience.html#our-house",
+    "title": "Experience",
+    "section": "",
+    "text": "Public Health Intern · May–August 2026\n\nAnalyzed health outcomes in R and benchmarked clinic performance against comparable clinics and national targets.\nDeveloped Excel dashboards and data-quality tools to support reporting across health, shelter, and early-childhood services.\n\nUndergraduate Analyst · January–May 2025\n\nAnalyzed client satisfaction surveys in R, using statistical tests and subgroup comparisons to examine disparities in housing stability and access to health services."
+  },
+  {
+    "objectID": "experience.html#teaching-at-emory",
+    "href": "experience.html#teaching-at-emory",
+    "title": "Experience",
+    "section": "Teaching at Emory",
+    "text": "Teaching at Emory\nTeaching Assistant and Grader · January 2025–present\nDepartment of Data and Decision Sciences, Emory University\nIntroduction to Statistical Computing I & II (DATASCI 150 & 151)\n\nHold weekly office hours to help students use R and Python for data analysis and visualization.\nGrade assignments and provide feedback to help students understand and correct errors."
+  },
+  {
+    "objectID": "experience.html#biotechnology-internship",
+    "href": "experience.html#biotechnology-internship",
+    "title": "Experience",
+    "section": "Biotechnology Internship",
+    "text": "Biotechnology Internship\nR&D Intern — CNS Therapeutics · June–September 2025\nConfidential Biotechnology Company\n\nDeveloped Python tools to collect and structure clinical trial data for research on central nervous system therapeutics.\nBuilt data infrastructure using Docker and PostgreSQL to support predictive modeling."
+  },
+  {
+    "objectID": "experience.html#biokind-analytics",
+    "href": "experience.html#biokind-analytics",
+    "title": "Experience",
+    "section": "BioKind Analytics",
+    "text": "BioKind Analytics\nVice President, Emory University Chapter · August 2024–present\n\nDesign and lead healthcare analytics workshops, teaching undergraduate analysts practical statistical programming skills."
+  }
+]
